@@ -136,3 +136,12 @@ Away from the editor, I'm **Management Lead at the Computer Society of India (CS
   <a href="mailto:khuranakrrish086@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" height="28" alt="Email" /></a><br/>
   <sub>Open to AI/ML Engineer, Generative AI, Machine Learning, Python Developer and AI Engineer internships.</sub>
 </p>
+
+## Currently Exploring
+
+- 🤖 Building AI-powered applications and RAG systems.
+- 🧠 Exploring Machine Learning and Generative AI.
+- ⚙️ Developing projects with Python, FastAPI and React.
+- 🚀 Improving my problem-solving and software engineering skills.
+
+
