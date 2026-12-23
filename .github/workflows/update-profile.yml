@@ -27,7 +27,7 @@ jobs:
 
       - name: Fetch GitHub data and render SVG cards
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: npm run build
 
       - name: Validate generated SVGs

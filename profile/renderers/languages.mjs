@@ -11,7 +11,6 @@ export function renderLanguages({ config, data, t, fontCss }) {
   const width = 840;
   const height = 225;
   const langs = (data.languages || []).slice(0, 6);
-  const isFallback = Boolean(data.isSample || data.languagesFallback);
 
   const styles = `
     @keyframes barGrow {
@@ -52,15 +51,16 @@ export function renderLanguages({ config, data, t, fontCss }) {
   const rowH = 32;
   const listStartY = 112;
 
-  const rows = langs
-    .map((lang, idx) => {
-      const col = idx % cols;
-      const row = Math.floor(idx / cols);
-      const x = 28 + col * (colW + 20);
-      const y = listStartY + row * rowH;
-      const meterW = Math.max(6, Math.round((lang.percent / 100) * 140));
+  const rows = langs.length
+    ? langs
+        .map((lang, idx) => {
+          const col = idx % cols;
+          const row = Math.floor(idx / cols);
+          const x = 28 + col * (colW + 20);
+          const y = listStartY + row * rowH;
+          const meterW = Math.max(6, Math.round((lang.percent / 100) * 140));
 
-      return `
+          return `
       <g class="anim-fade" style="animation-delay: ${(0.12 + idx * 0.07).toFixed(2)}s">
         <circle cx="${x + 6}" cy="${y + 10}" r="5" fill="${lang.color || t.accent}" />
         <text x="${x + 20}" y="${y + 14}" font-family="${FONT_SANS}" font-size="13" font-weight="600" fill="${t.text}">${esc(lang.name)}</text>
@@ -68,11 +68,12 @@ export function renderLanguages({ config, data, t, fontCss }) {
         <rect x="${x + 175}" y="${y + 6}" width="${meterW}" height="7" rx="3.5" fill="${lang.color || t.accent}" class="bar-grow" style="animation-delay: ${(0.2 + idx * 0.07).toFixed(2)}s" />
         <text x="${x + colW}" y="${y + 14}" text-anchor="end" font-family="${FONT_MONO}" font-size="12" font-weight="700" fill="${t.muted}">${esc(lang.percent.toFixed(1))}%</text>
       </g>`;
-    })
-    .join('');
+        })
+        .join('')
+    : `<text x="28" y="136" font-family="${FONT_MONO}" font-size="13" fill="${t.muted}">Language byte breakdown unavailable.</text>`;
 
-  const rightText = isFallback
-    ? 'SAMPLE FALLBACK (NEEDS GITHUB_TOKEN)'
+  const rightText = data.isSample
+    ? 'SAMPLE MODE (LOCAL TEST)'
     : `BYTE-WEIGHTED • @${config.username}`;
 
   const body = `
@@ -83,9 +84,7 @@ export function renderLanguages({ config, data, t, fontCss }) {
     rightText,
     t
   })}
-  <g clip-path="url(#lang-bar-clip)" class="bar-grow">
-    ${segments.join('')}
-  </g>
+  ${langs.length ? `<g clip-path="url(#lang-bar-clip)" class="bar-grow">${segments.join('')}</g>` : ''}
   ${rows}
   `;
 
@@ -94,7 +93,7 @@ export function renderLanguages({ config, data, t, fontCss }) {
     width,
     height,
     title: 'Programming Language Distribution',
-    desc: `Programming languages used by ${config.username}: ${langs.map((l) => `${l.name} ${l.percent}%`).join(', ')}.`,
+    desc: `Programming languages used by ${config.username}: ${langs.map((l) => `${l.name} ${l.percent}%`).join(', ') || 'unavailable'}.`,
     fontCss,
     styles,
     defs,

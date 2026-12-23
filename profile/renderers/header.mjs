@@ -51,47 +51,9 @@ function renderPixelName(name, startX, startY, t) {
   return rects.join('');
 }
 
-function renderPortraitGrid(avatar, x0, y0, t) {
-  const grid = 40;
-  const cell = 4; // 40 * 4 = 160x160
-  const pixels = avatar?.pixels;
-
-  if (!pixels || pixels.length !== grid * grid) {
-    // Deterministic fallback pixel pattern if no avatar was cached
-    const fallback = [];
-    for (let r = 0; r < grid; r += 1) {
-      for (let c = 0; c < grid; c += 1) {
-        const dist = Math.hypot(r - 19.5, c - 19.5);
-        const fill = dist < 12 ? t.accent : dist < 16 ? t.accent2 : t.bgAlt;
-        const wave = Math.floor((r + c) / 8) % 10;
-        fallback.push(
-          `<rect x="${x0 + c * cell}" y="${y0 + r * cell}" width="${cell}" height="${cell}" fill="${fill}" class="px-av px-a-${wave}" />`
-        );
-      }
-    }
-    return fallback.join('');
-  }
-
-  const rects = [];
-  for (let r = 0; r < grid; r += 1) {
-    const wave = Math.floor((r * 10) / grid);
-    for (let c = 0; c < grid; c += 1) {
-      const color = pixels[r * grid + c];
-      rects.push(
-        `<rect x="${x0 + c * cell}" y="${y0 + r * cell}" width="${cell}" height="${cell}" fill="${color}" class="px-av px-a-${wave}" />`
-      );
-    }
-  }
-  return rects.join('');
-}
-
 export function renderHeader({ config, data, t, fontCss }) {
   const width = 840;
   const height = 240;
-
-  const waveStyles = Array.from({ length: 10 }, (_, i) =>
-    `.px-a-${i} { animation-delay: ${(i * 0.045).toFixed(3)}s; }`
-  ).join('\n    ');
 
   const nameStyles = Array.from({ length: 12 }, (_, i) =>
     `.px-n-${i} { animation-delay: ${(0.12 + i * 0.055).toFixed(3)}s; }`
@@ -103,11 +65,6 @@ export function renderHeader({ config, data, t, fontCss }) {
       70% { opacity: 1; transform: scale(1.06); }
       100% { opacity: 1; transform: scale(1); }
     }
-    .px-av {
-      animation: pixelPop 0.35s ease-out both;
-      transform-box: fill-box;
-      transform-origin: center;
-    }
     .px-name {
       animation: pixelPop 0.38s cubic-bezier(0.2, 0.8, 0.2, 1) both;
       transform-box: fill-box;
@@ -116,7 +73,6 @@ export function renderHeader({ config, data, t, fontCss }) {
     .cursor-blink {
       animation: pulseSoft 1.1s steps(2, start) infinite;
     }
-    ${waveStyles}
     ${nameStyles}
   `;
 
@@ -144,17 +100,22 @@ export function renderHeader({ config, data, t, fontCss }) {
 
   const defs = `
     <clipPath id="avatar-clip">
-      <rect x="28" y="40" width="160" height="160" rx="12" />
+      <rect x="28" y="40" width="160" height="160" rx="18" />
     </clipPath>
   `;
 
+  const avatarDataUri = data.avatar?.dataUri || '';
+  const portraitSvg = avatarDataUri
+    ? `<image href="${avatarDataUri}" x="28" y="40" width="160" height="160" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)" />`
+    : `<rect x="28" y="40" width="160" height="160" rx="18" fill="${t.bgAlt}" />
+       <text x="108" y="126" text-anchor="middle" font-family="${FONT_MONO}" font-size="28" font-weight="700" fill="${t.accent}">KK</text>`;
+
   const body = `
   ${cardFrame({ width, height, t })}
-  <rect x="26" y="38" width="164" height="164" rx="13" fill="${t.bgAlt}" stroke="${t.border}" stroke-width="1.5" />
-  <g clip-path="url(#avatar-clip)">
-    ${renderPortraitGrid(data.avatar, 28, 40, t)}
+  <g class="anim-fade">
+    <rect x="26" y="38" width="164" height="164" rx="20" fill="${t.bgAlt}" stroke="url(#accent-grad)" stroke-width="2" />
+    ${portraitSvg}
   </g>
-  <text x="108" y="218" text-anchor="middle" font-family="${FONT_MONO}" font-size="10" fill="${t.muted}">40x40 PIXEL PORTRAIT</text>
 
   <text x="218" y="48" font-family="${FONT_MONO}" font-size="11" font-weight="700" fill="${t.accent2}" letter-spacing="1.2">~/PROFILE/README.MD</text>
   <g>
@@ -178,7 +139,7 @@ export function renderHeader({ config, data, t, fontCss }) {
     width,
     height,
     title: `${config.profile.name} — Profile Header`,
-    desc: `40x40 pixel-art portrait of ${config.profile.name}, animated pixel name header, role (${config.profile.role}), and status (${config.profile.status}).`,
+    desc: `Profile photograph of ${config.profile.name}, animated pixel name header, role (${config.profile.role}), and status (${config.profile.status}).`,
     fontCss,
     styles,
     defs,

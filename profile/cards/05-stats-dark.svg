@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="215" viewBox="0 0 840 215" role="img" aria-labelledby="stats-card-title stats-card-desc">
   <title id="stats-card-title">GitHub Statistics</title>
-  <desc id="stats-card-desc">GitHub statistics for KrrishKhurana06: 1 stars, 612 commits, 23 pull requests, 5 public repositories.</desc>
+  <desc id="stats-card-desc">GitHub statistics for KrrishKhurana06: 1 stars, N/A commits, 0 pull requests, 5 public repositories.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A78BFA" />
@@ -53,7 +53,7 @@
   
   <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1.4">05 // GITHUB STATISTICS</text>
   <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">Account &amp; Contribution Metrics</text>
-  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">* SAMPLE FALLBACK (NEEDS GITHUB_TOKEN)</text>
+  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">LIVE REST API • @KrrishKhurana06</text>
   
       <g class="anim-fade" style="animation-delay: 0.06s">
         <rect x="28" y="76" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />
@@ -62,18 +62,18 @@
       </g>
       <g class="anim-fade" style="animation-delay: 0.11s">
         <rect x="228" y="76" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="242" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#38BDF8">612</text>
-        <text x="242" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Total Commits *</text>
+        <text x="242" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#8B949E">N/A</text>
+        <text x="242" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Total Commits</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.16s">
         <rect x="428" y="76" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="442" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#A78BFA">23</text>
-        <text x="442" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Pull Requests *</text>
+        <text x="442" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#A78BFA">0</text>
+        <text x="442" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Pull Requests</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.21s">
         <rect x="628" y="76" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="642" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#38BDF8">11</text>
-        <text x="642" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Issues *</text>
+        <text x="642" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#38BDF8">0</text>
+        <text x="642" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Issues</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.26s">
         <rect x="28" y="144" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />
@@ -82,8 +82,8 @@
       </g>
       <g class="anim-fade" style="animation-delay: 0.31s">
         <rect x="228" y="144" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="242" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#F0F6FC">9</text>
-        <text x="242" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Contributed To *</text>
+        <text x="242" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#8B949E">N/A</text>
+        <text x="242" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Contributed To</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.36s">
         <rect x="428" y="144" width="184" height="56" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1" />

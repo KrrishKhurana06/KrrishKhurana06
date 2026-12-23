@@ -10,6 +10,20 @@ const SAMPLE_PATH = path.join(__dirname, 'sample-data.json');
 const DATA_PATH = path.join(__dirname, 'data.json');
 const AVATAR_CACHE_PATH = path.join(__dirname, 'avatar.png');
 
+const LANGUAGE_COLORS = {
+  Python: '#3572A5',
+  JavaScript: '#F7DF1E',
+  TypeScript: '#3178C6',
+  HTML: '#E34F26',
+  CSS: '#663399',
+  SCSS: '#C6538C',
+  Shell: '#89E051',
+  Dockerfile: '#384D54',
+  Jupyter: '#DA5B0B',
+  'Jupyter Notebook': '#DA5B0B',
+  Markdown: '#8B949E'
+};
+
 const GRAPHQL_QUERY = `
 query UserProfile($login: String!) {
   user(login: $login) {
@@ -108,7 +122,6 @@ function computeStreaks(weeks) {
     if (day.contributionCount > 0) {
       currentStreak += 1;
     } else if (i === days.length - 1) {
-      // Today might have 0 contributions so far; check yesterday
       continue;
     } else {
       break;
@@ -152,7 +165,7 @@ function buildSampleWeeks() {
   return weeks;
 }
 
-function aggregateLanguages(repos) {
+function aggregateLanguagesFromGraphQL(repos) {
   const totals = new Map();
   let grandTotal = 0;
 
@@ -160,7 +173,7 @@ function aggregateLanguages(repos) {
     const edges = repo.languages?.edges || [];
     for (const edge of edges) {
       const name = edge.node?.name;
-      const color = edge.node?.color || '#8B949E';
+      const color = edge.node?.color || LANGUAGE_COLORS[name] || '#8B949E';
       const size = edge.size || 0;
       if (!name || size <= 0) continue;
       grandTotal += size;
@@ -170,6 +183,10 @@ function aggregateLanguages(repos) {
     }
   }
 
+  return finalizeLanguagePercentages(totals, grandTotal);
+}
+
+function finalizeLanguagePercentages(totals, grandTotal) {
   if (grandTotal === 0) return [];
 
   const sorted = [...totals.values()].sort((a, b) => b.bytes - a.bytes);
@@ -242,7 +259,7 @@ function parseEventsToGitLog(events, username) {
   return entries;
 }
 
-async function generatePixelPortrait(avatarUrl) {
+async function fetchAndEmbedAvatar(avatarUrl) {
   let imgBuffer = null;
 
   if (avatarUrl) {
@@ -255,7 +272,7 @@ async function generatePixelPortrait(avatarUrl) {
         await fs.writeFile(AVATAR_CACHE_PATH, imgBuffer);
       }
     } catch {
-      // Fall back to cached avatar if available
+      // Fall back to cached avatar if offline
     }
   }
 
@@ -267,26 +284,16 @@ async function generatePixelPortrait(avatarUrl) {
     }
   }
 
-  const size = 40;
-  const { data } = await sharp(imgBuffer)
-    .resize(size, size, { fit: 'cover', position: 'centre' })
-    .removeAlpha()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-
-  const pixels = [];
-  for (let i = 0; i < size * size; i += 1) {
-    const r = data[i * 3];
-    const g = data[i * 3 + 1];
-    const b = data[i * 3 + 2];
-    const hex = `#${[r, g, b].map((v) => v.toString(16).padStart(2, '0')).join('')}`;
-    pixels.push(hex);
-  }
+  const meta = await sharp(imgBuffer).metadata();
+  const mime = meta.format === 'jpeg' ? 'image/jpeg' : 'image/png';
+  const dataUri = `data:${mime};base64,${imgBuffer.toString('base64')}`;
 
   return {
-    size,
-    source: avatarUrl || 'cached-avatar.png',
-    pixels
+    source: avatarUrl || 'profile/avatar.png',
+    width: meta.width || 420,
+    height: meta.height || 420,
+    format: meta.format || 'png',
+    dataUri
   };
 }
 
@@ -337,21 +344,22 @@ async function fetchGraphQL(username, token) {
 async function main() {
   const useSample = process.argv.includes('--sample');
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, 'utf8'));
-  const sample = JSON.parse(await fs.readFile(SAMPLE_PATH, 'utf8'));
   const username = config.username;
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 
   if (useSample) {
+    const sample = JSON.parse(await fs.readFile(SAMPLE_PATH, 'utf8'));
     const weeks = sample.contributions?.weeks?.length ? sample.contributions.weeks : buildSampleWeeks();
-    const avatar = await generatePixelPortrait(null);
+    const avatar = await fetchAndEmbedAvatar(null);
     const out = {
       ...sample,
       isSample: true,
-      sampleNote: 'Generated in --sample mode from profile/sample-data.json',
+      graphqlAvailable: false,
+      sampleNote: 'Generated in --sample mode for local testing only.',
       fetchedAt: new Date().toISOString(),
       avatar,
       contributions: {
-        total: sample.contributions?.total || sample.stats?.totalCommits || 0,
+        total: sample.contributions?.total ?? sample.stats?.totalCommits ?? 0,
         weeks
       },
       activity: [
@@ -362,7 +370,7 @@ async function main() {
       ]
     };
     await fs.writeFile(DATA_PATH, JSON.stringify(out, null, 2));
-    console.log(`Wrote sample data to ${path.relative(ROOT, DATA_PATH)}`);
+    console.log(`Wrote sample test data to ${path.relative(ROOT, DATA_PATH)}`);
     return;
   }
 
@@ -385,13 +393,13 @@ async function main() {
     const totalForks = repos.reduce((sum, r) => sum + (r.forkCount || 0), 0);
     const weeks = user.contributionsCollection?.contributionCalendar?.weeks || [];
     const { currentStreak, longestStreak } = computeStreaks(weeks);
-    const languages = aggregateLanguages(repos);
-    const avatar = await generatePixelPortrait(user.avatarUrl);
+    const languages = aggregateLanguagesFromGraphQL(repos);
+    const avatar = await fetchAndEmbedAvatar(user.avatarUrl);
 
     const out = {
       username,
       isSample: false,
-      partialSample: false,
+      graphqlAvailable: true,
       fetchedAt: new Date().toISOString(),
       profile: {
         login: user.login,
@@ -422,7 +430,7 @@ async function main() {
         stars: r.stargazerCount || 0,
         forks: r.forkCount || 0,
         language: r.primaryLanguage?.name || 'Markdown',
-        languageColor: r.primaryLanguage?.color || '#8B949E',
+        languageColor: r.primaryLanguage?.color || LANGUAGE_COLORS[r.primaryLanguage?.name] || '#8B949E',
         description: r.description || '',
         url: r.url,
         updatedAt: r.updatedAt
@@ -435,34 +443,62 @@ async function main() {
     };
 
     await fs.writeFile(DATA_PATH, JSON.stringify(out, null, 2));
-    console.log(`Wrote real GraphQL + REST data to ${path.relative(ROOT, DATA_PATH)}`);
+    console.log(`Wrote live GraphQL + REST data to ${path.relative(ROOT, DATA_PATH)}`);
     return;
   }
 
-  // No GITHUB_TOKEN locally: fetch real public REST data, and mark GraphQL-only metrics as sample fallback
-  console.log(`GITHUB_TOKEN not set; fetching public REST data for ${username} with sample fallback for GraphQL metrics...`);
+  // Unauthenticated production mode: fetch real REST data only; never inject sample numbers.
+  console.log(`GITHUB_TOKEN not set; fetching live public REST data for ${username} (GraphQL-only metrics marked unavailable)...`);
   const restUser = await fetchJson(`https://api.github.com/users/${username}`);
   const restRepos = await fetchJson(
     `https://api.github.com/users/${username}/repos?sort=updated&per_page=100`
   );
   const ownedRepos = restRepos.filter((r) => !r.fork && !r.archived);
-  const avatar = await generatePixelPortrait(restUser.avatar_url);
+  const avatar = await fetchAndEmbedAvatar(restUser.avatar_url);
 
   const totalStars = ownedRepos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
   const totalForks = ownedRepos.reduce((sum, r) => sum + (r.forks_count || 0), 0);
 
-  // Aggregate language counts from public repos as a real fallback if available, else sample
-  const langCounts = new Map();
+  // Fetch real per-repository language bytes via REST
+  const langTotals = new Map();
+  let langGrandTotal = 0;
   for (const r of ownedRepos) {
-    if (!r.language) continue;
-    langCounts.set(r.language, (langCounts.get(r.language) || 0) + 1);
+    try {
+      const repoLangs = await fetchJson(r.languages_url);
+      for (const [name, bytes] of Object.entries(repoLangs)) {
+        if (!bytes || bytes <= 0) continue;
+        langGrandTotal += bytes;
+        const prev = langTotals.get(name) || {
+          name,
+          color: LANGUAGE_COLORS[name] || '#8B949E',
+          bytes: 0
+        };
+        prev.bytes += bytes;
+        langTotals.set(name, prev);
+      }
+    } catch (err) {
+      console.warn(`Warning: failed to fetch languages for ${r.name}: ${err.message}`);
+    }
+  }
+  const languages = finalizeLanguagePercentages(langTotals, langGrandTotal);
+
+  let pullRequests = null;
+  let issues = null;
+  try {
+    const [prRes, issueRes] = await Promise.all([
+      fetchJson(`https://api.github.com/search/issues?q=author:${username}+type:pr`),
+      fetchJson(`https://api.github.com/search/issues?q=author:${username}+type:issue`)
+    ]);
+    pullRequests = prRes.total_count ?? null;
+    issues = issueRes.total_count ?? null;
+  } catch (err) {
+    console.warn(`Warning: failed to fetch PR/issue counts: ${err.message}`);
   }
 
   const out = {
     username,
     isSample: false,
-    partialSample: true,
-    sampleNote: 'Profile, repositories, avatar, and activity are live GitHub REST data; commit/PR/streak/calendar metrics use sample fallback until GITHUB_TOKEN is provided.',
+    graphqlAvailable: false,
     fetchedAt: new Date().toISOString(),
     profile: {
       login: restUser.login,
@@ -478,36 +514,33 @@ async function main() {
     stats: {
       totalStars,
       totalForks,
-      totalCommits: sample.stats.totalCommits,
-      pullRequests: sample.stats.pullRequests,
-      issues: sample.stats.issues,
-      contributedTo: sample.stats.contributedTo,
-      currentStreak: sample.stats.currentStreak,
-      longestStreak: sample.stats.longestStreak,
-      graphqlFallback: true
+      totalCommits: null,
+      pullRequests,
+      issues,
+      contributedTo: null,
+      currentStreak: null,
+      longestStreak: null
     },
-    languages: sample.languages,
-    languagesFallback: true,
+    languages,
     repositories: ownedRepos.map((r) => ({
       name: r.name,
       stars: r.stargazers_count || 0,
       forks: r.forks_count || 0,
       language: r.language || 'Markdown',
-      languageColor: '#8B949E',
+      languageColor: LANGUAGE_COLORS[r.language] || '#8B949E',
       description: r.description || '',
       url: r.html_url,
       updatedAt: r.updated_at
     })),
     contributions: {
-      total: sample.contributions?.total || sample.stats.totalCommits,
-      weeks: sample.contributions?.weeks?.length ? sample.contributions.weeks : buildSampleWeeks(),
-      graphqlFallback: true
+      total: null,
+      weeks: []
     },
     activity: events
   };
 
   await fs.writeFile(DATA_PATH, JSON.stringify(out, null, 2));
-  console.log(`Wrote hybrid REST + sample-fallback data to ${path.relative(ROOT, DATA_PATH)}`);
+  console.log(`Wrote live REST data (no sample fallback) to ${path.relative(ROOT, DATA_PATH)}`);
 }
 
 main().catch((err) => {

@@ -1,16 +1,16 @@
 import {
   FONT_MONO,
-  FONT_SANS,
   cardFrame,
   esc,
   getSimpleIcon,
+  pill,
   sectionHeader,
   svgDocument
 } from '../lib/svg.mjs';
 
 export function renderStack({ config, t, fontCss }) {
   const width = 840;
-  const height = 290;
+  const height = 314;
   const groups = config.techGroups.slice(0, 6);
 
   const cols = 3;
@@ -53,7 +53,32 @@ export function renderStack({ config, t, fontCss }) {
     })
     .join('');
 
-  const focusText = config.aiFocus.join('  •  ');
+  // Render AI/ML focus keywords as wrapped pill chips so they never overflow
+  const chipStartX = 122;
+  const chipMaxX = 798;
+  let chipX = chipStartX;
+  let chipY = 250;
+  const chipSvgs = [];
+
+  for (const topic of config.aiFocus) {
+    const estW = Math.max(48, Math.round(topic.length * (10 * 0.62) + 18));
+    if (chipX + estW > chipMaxX) {
+      chipX = 40;
+      chipY += 24;
+    }
+    const chip = pill({
+      x: chipX,
+      y: chipY,
+      text: topic,
+      fill: t.bg,
+      stroke: t.border,
+      textColor: t.muted,
+      height: 19,
+      fontSize: 10
+    });
+    chipSvgs.push(chip.svg);
+    chipX += chip.width + 6;
+  }
 
   const body = `
   ${cardFrame({ width, height, t })}
@@ -65,10 +90,9 @@ export function renderStack({ config, t, fontCss }) {
   })}
   ${groupCards}
   <g class="anim-fade" style="animation-delay: 0.45s">
-    <rect x="28" y="246" width="784" height="26" rx="6" fill="${t.bgAlt}" stroke="${t.border}" stroke-width="1" />
-    <text x="42" y="263" font-family="${FONT_MONO}" font-size="10.5" fill="${t.muted}">
-      <tspan fill="${t.accent}" font-weight="700">AI/ML FOCUS: </tspan>${esc(focusText)}
-    </text>
+    <rect x="28" y="242" width="784" height="58" rx="8" fill="${t.bgAlt}" stroke="${t.border}" stroke-width="1" />
+    <text x="40" y="263" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${t.accent}">AI/ML FOCUS:</text>
+    ${chipSvgs.join('')}
   </g>
   `;
 

@@ -54,9 +54,8 @@ async function validateFile(filePath, cardId) {
     errors.push('Contains external http(s) URL inside SVG');
   }
   if (cardId === '01-header') {
-    const pixelMatches = xml.match(/class="px-av /g) || [];
-    if (pixelMatches.length !== 1600) {
-      errors.push(`Expected 1600 portrait pixels (40x40), found ${pixelMatches.length}`);
+    if (!/<image\s+href="data:image\/(png|jpeg);base64,/i.test(xml)) {
+      errors.push('Missing embedded base64 profile photograph (<image href="data:image/...">)');
     }
   }
 
