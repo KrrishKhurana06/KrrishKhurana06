@@ -1,0 +1,43 @@
+{
+  "username": "KrrishKhurana06",
+  "isSample": true,
+  "fetchedAt": "2026-12-23T00:00:00.000Z",
+  "profile": {
+    "login": "KrrishKhurana06",
+    "name": "Krrish Khurana",
+    "avatarUrl": "",
+    "bio": "AI/ML engineer in progress | Full-stack AI developer",
+    "followers": 42,
+    "following": 28,
+    "publicRepos": 14,
+    "createdAt": "2024-06-01T00:00:00Z"
+  },
+  "stats": {
+    "totalStars": 87,
+    "totalForks": 19,
+    "totalCommits": 612,
+    "pullRequests": 23,
+    "issues": 11,
+    "contributedTo": 9,
+    "currentStreak": 6,
+    "longestStreak": 21,
+    "contributionDays": []
+  },
+  "languages": [
+    { "name": "Python", "color": "#3572A5", "percent": 46.2 },
+    { "name": "TypeScript", "color": "#3178C6", "percent": 22.8 },
+    { "name": "JavaScript", "color": "#F7DF1E", "percent": 15.4 },
+    { "name": "CSS", "color": "#663399", "percent": 8.1 },
+    { "name": "HTML", "color": "#E34F26", "percent": 4.9 },
+    { "name": "Other", "color": "#8B949E", "percent": 2.6 }
+  ],
+  "repositories": [
+    { "name": "hrms-ai-chatbot", "stars": 34, "forks": 7, "language": "Python", "description": "Document-grounded RAG HR assistant" },
+    { "name": "jobpilot-ai", "stars": 21, "forks": 4, "language": "TypeScript", "description": "AI job search and application tracker" },
+    { "name": "KrrishKhurana06", "stars": 3, "forks": 1, "language": "Markdown", "description": "Profile README" }
+  ],
+  "contributions": {
+    "total": 612,
+    "weeks": []
+  }
+}

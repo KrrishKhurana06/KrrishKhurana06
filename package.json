@@ -1,0 +1,23 @@
+{
+  "name": "krrishkhurana06-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated GitHub profile README cards for KrrishKhurana06",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "build:sample": "node profile/fetch.mjs --sample && node profile/render.mjs",
+    "validate": "node profile/validate.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "sharp": "0.35.6",
+    "simple-icons": "15.22.0",
+    "subset-font": "2.10.0"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "username": "KrrishKhurana06",
+  "profile": {
+    "name": "Krrish Khurana",
+    "tagline": "Building intelligent systems, practical AI applications, and software that solves real problems.",
+    "role": "AI/ML Engineer in Progress | Full-Stack AI Developer",
+    "location": "India",
+    "status": "Open to AI/ML internships",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/KrrishKhurana06", "icon": "github" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/krrishkhurana06/", "icon": "linkedin" },
+      { "label": "Email", "url": "mailto:khuranakrrish086@gmail.com", "icon": "gmail" }
+    ]
+  },
+  "about": {
+    "headline": "B.Tech CSE (AI & ML) student at SRM Institute of Science and Technology, 2024-2028",
+    "body": [
+      "I'm a B.Tech Computer Science Engineering student specializing in AI and Machine Learning, working toward a career as an AI/ML engineer who ships real software.",
+      "My interests sit where Generative AI meets engineering: LLM applications, retrieval-augmented generation (RAG), and the full-stack systems that put them in front of users, from FastAPI services to React interfaces.",
+      "Away from the editor, I'm Management Lead at the Computer Society of India (CSI). I'm currently looking for AI/ML internships."
+    ],
+    "highlights": [
+      { "value": "~50", "label": "members coordinated at CSI" },
+      { "value": "500+", "label": "event participants reached" },
+      { "value": "2024-2028", "label": "B.Tech CSE (AI & ML)" }
+    ]
+  },
+  "projects": [
+    {
+      "title": "HRMS AI Chatbot",
+      "status": "BUILT",
+      "summary": "An intelligent enterprise HR assistant grounded in company documents.",
+      "stack": ["React", "Vite", "Python", "FastAPI", "PostgreSQL", "pgvector", "LangChain", "LlamaIndex", "NVIDIA Nemotron", "Docker"]
+    },
+    {
+      "title": "JobPilot AI",
+      "status": "IN DEVELOPMENT",
+      "summary": "An AI-powered job search and application management platform.",
+      "stack": ["Job discovery", "Resume optimization", "Application tracking", "Workflow automation"]
+    }
+  ],
+  "techGroups": [
+    { "label": "Languages", "items": ["python", "javascript", "typescript", "html5", "css"] },
+    { "label": "Frontend", "items": ["react", "vite", "tailwindcss"] },
+    { "label": "Backend", "items": ["fastapi", "python"] },
+    { "label": "Databases", "items": ["postgresql", "sqlite"] },
+    { "label": "Tools", "items": ["git", "github", "docker", "linux", "postman"] },
+    { "label": "AI / ML", "items": ["huggingface", "langchain", "nvidia", "sqlalchemy"] }
+  ],
+  "aiFocus": ["Machine Learning", "Deep Learning", "NLP", "LLMs", "RAG", "LangChain", "LlamaIndex", "Hugging Face", "Prompt Engineering"],
+  "currentlyExploring": [
+    "Building AI-powered applications and RAG systems.",
+    "Exploring Machine Learning and Generative AI.",
+    "Developing projects with Python, FastAPI and React.",
+    "Improving my problem-solving and software engineering skills."
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FFFFFF",
+      "bgAlt": "#F6F8FA",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#656D76",
+      "accent": "#7C3AED",
+      "accent2": "#0284C7",
+      "grid": "#D8DEE4",
+      "shadow": "#7C3AED22"
+    },
+    "dark": {
+      "bg": "#0D1117",
+      "bgAlt": "#161B22",
+      "border": "#30363D",
+      "text": "#F0F6FC",
+      "muted": "#8B949E",
+      "accent": "#A78BFA",
+      "accent2": "#38BDF8",
+      "grid": "#21262D",
+      "shadow": "#7C3AED33"
+    }
+  }
+}
