@@ -15,7 +15,10 @@ const EXPECTED_CARDS = [
   '06-languages',
   '07-contributions',
   '08-projects',
-  '09-footer'
+  '09-footer',
+  '09-btn-github',
+  '09-btn-linkedin',
+  '09-btn-email'
 ];
 
 const THEMES = ['light', 'dark'];

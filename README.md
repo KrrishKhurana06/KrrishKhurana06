@@ -74,10 +74,28 @@
   <img src="profile/cards/09-footer-light.svg" alt="Profile footer with animated contribution squares and contact links for Krrish Khurana" width="100%" />
 </picture>
 
-<p>
-  <a href="https://github.com/KrrishKhurana06"><img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" height="30" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/krrishkhurana06/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" height="30" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:khuranakrrish086@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" height="30" alt="Email" /></a>
+<p align="center">
+  <a href="https://github.com/KrrishKhurana06">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-btn-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="profile/cards/09-btn-github-light.svg" />
+      <img src="profile/cards/09-btn-github-light.svg" width="128" height="30" alt="GitHub" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/krrishkhurana06/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="profile/cards/09-btn-linkedin-light.svg" />
+      <img src="profile/cards/09-btn-linkedin-light.svg" width="128" height="30" alt="LinkedIn" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="mailto:khuranakrrish086@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-btn-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="profile/cards/09-btn-email-light.svg" />
+      <img src="profile/cards/09-btn-email-light.svg" width="128" height="30" alt="Email" />
+    </picture>
+  </a>
 </p>
 
 </div>

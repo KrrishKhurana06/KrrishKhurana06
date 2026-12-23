@@ -10,7 +10,7 @@ import { renderStats } from './renderers/stats.mjs';
 import { renderLanguages } from './renderers/languages.mjs';
 import { renderContributions } from './renderers/contributions.mjs';
 import { renderProjects } from './renderers/projects.mjs';
-import { renderFooter } from './renderers/footer.mjs';
+import { renderFooter, renderFooterButton } from './renderers/footer.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CONFIG_PATH = path.join(__dirname, 'config.json');
@@ -61,7 +61,18 @@ async function main() {
     }
   }
 
-  console.log(`Rendered ${count} SVG cards (${CARDS.length} cards x 2 themes) in profile/cards/`);
+  for (const link of (config.profile.links || []).slice(0, 3)) {
+    const slug = String(link.label).toLowerCase();
+    for (const themeName of themes) {
+      const t = config.theme[themeName];
+      const svg = renderFooterButton({ link, t, fontCss });
+      const outPath = path.join(CARDS_DIR, `09-btn-${slug}-${themeName}.svg`);
+      await fs.writeFile(outPath, svg, 'utf8');
+      count += 1;
+    }
+  }
+
+  console.log(`Rendered ${count} SVG files in profile/cards/`);
 }
 
 main().catch((err) => {

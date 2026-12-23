@@ -68,20 +68,20 @@
   <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1.4">06 // PROGRAMMING LANGUAGES</text>
   <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">Language Distribution</text>
   <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">BYTE-WEIGHTED • @KrrishKhurana06</text>
-  <g clip-path="url(#lang-bar-clip)" class="bar-grow"><rect x="28" y="78" width="435" height="14" fill="#f1e05a" /><rect x="463" y="78" width="187" height="14" fill="#e34c26" /><rect x="650" y="78" width="103" height="14" fill="#3572A5" /><rect x="753" y="78" width="59" height="14" fill="#663399" /></g>
+  <g clip-path="url(#lang-bar-clip)" class="bar-grow"><rect x="28" y="78" width="435" height="14" fill="#F7DF1E" /><rect x="463" y="78" width="187" height="14" fill="#E34F26" /><rect x="650" y="78" width="103" height="14" fill="#3572A5" /><rect x="753" y="78" width="59" height="14" fill="#663399" /></g>
   
       <g class="anim-fade" style="animation-delay: 0.12s">
-        <circle cx="34" cy="122" r="5" fill="#f1e05a" />
+        <circle cx="34" cy="122" r="5" fill="#F7DF1E" />
         <text x="48" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">JavaScript</text>
         <rect x="203" y="118" width="140" height="7" rx="3.5" fill="#161B22" stroke="#30363D" stroke-width="0.5" />
-        <rect x="203" y="118" width="78" height="7" rx="3.5" fill="#f1e05a" class="bar-grow" style="animation-delay: 0.20s" />
+        <rect x="203" y="118" width="78" height="7" rx="3.5" fill="#F7DF1E" class="bar-grow" style="animation-delay: 0.20s" />
         <text x="410" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#8B949E">55.5%</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.19s">
-        <circle cx="436" cy="122" r="5" fill="#e34c26" />
+        <circle cx="436" cy="122" r="5" fill="#E34F26" />
         <text x="450" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">HTML</text>
         <rect x="605" y="118" width="140" height="7" rx="3.5" fill="#161B22" stroke="#30363D" stroke-width="0.5" />
-        <rect x="605" y="118" width="33" height="7" rx="3.5" fill="#e34c26" class="bar-grow" style="animation-delay: 0.27s" />
+        <rect x="605" y="118" width="33" height="7" rx="3.5" fill="#E34F26" class="bar-grow" style="animation-delay: 0.27s" />
         <text x="812" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#8B949E">23.9%</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.26s">

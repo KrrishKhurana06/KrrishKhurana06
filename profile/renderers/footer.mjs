@@ -3,8 +3,33 @@ import {
   FONT_SANS,
   cardFrame,
   esc,
+  getSimpleIcon,
   svgDocument
 } from '../lib/svg.mjs';
+
+export function renderFooterButton({ link, t, fontCss }) {
+  const width = 128;
+  const height = 30;
+  const icon = getSimpleIcon(link.icon);
+  const id = `footer-btn-${String(link.label).toLowerCase()}`;
+
+  const body = `
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="7" fill="${t.bgAlt}" stroke="${t.border}" stroke-width="1" />
+  ${icon ? `<svg x="10" y="7" width="16" height="16" viewBox="0 0 24 24"><path d="${icon.path}" fill="${t.accent}" /></svg>` : ''}
+  <text x="34" y="19" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" fill="${t.text}">${esc(link.label)}</text>
+  `;
+
+  return svgDocument({
+    id,
+    width,
+    height,
+    title: link.label,
+    desc: `${link.label} button`,
+    fontCss,
+    body,
+    t
+  });
+}
 
 export function renderFooter({ config, t, themeName, fontCss }) {
   const width = 840;
