@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/01-header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/01-header-light.svg" />
-    <img src="profile/cards/01-header-light.svg" alt="Krrish Khurana — 40x40 pixel-art portrait, animated pixel name header, AI/ML Engineer in Progress and Full-Stack AI Developer" width="100%" />
+    <img src="profile/cards/01-header-light.svg" alt="Krrish Khurana — Profile photograph, animated pixel name header, AI/ML Engineer in Progress and Full-Stack AI Developer" width="100%" />
   </picture>
 </a>
 
@@ -58,13 +58,43 @@
 
 <br/><br/>
 
-<a href="https://github.com/KrrishKhurana06?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-projects-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/08-projects-light.svg" />
-    <img src="profile/cards/08-projects-light.svg" alt="Featured GitHub repositories by KrrishKhurana06" width="100%" />
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/08-projects-light.svg" />
+  <img src="profile/cards/08-projects-light.svg" alt="Featured GitHub repositories by KrrishKhurana06" width="100%" />
+</picture>
+
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/KrrishKhurana06/HRMS-AI-CHATBOT">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-proj-1-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="profile/cards/08-proj-1-light.svg" />
+          <img src="profile/cards/08-proj-1-light.svg" alt="HRMS-AI-CHATBOT repository card" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/KrrishKhurana06/InterviewAI-">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-proj-2-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="profile/cards/08-proj-2-light.svg" />
+          <img src="profile/cards/08-proj-2-light.svg" alt="InterviewAI- repository card" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/KrrishKhurana06/ResumeIQ">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-proj-3-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="profile/cards/08-proj-3-light.svg" />
+          <img src="profile/cards/08-proj-3-light.svg" alt="ResumeIQ repository card" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/><br/>
 

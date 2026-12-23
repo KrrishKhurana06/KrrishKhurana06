@@ -12,7 +12,8 @@
     "render": "node profile/render.mjs",
     "build": "node profile/fetch.mjs && node profile/render.mjs",
     "build:sample": "node profile/fetch.mjs --sample && node profile/render.mjs",
-    "validate": "node profile/validate.mjs"
+    "validate": "node profile/validate.mjs",
+    "test": "node --test profile/tests/profile.test.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1",

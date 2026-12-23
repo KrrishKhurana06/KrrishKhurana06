@@ -25,7 +25,7 @@ export function renderFooterButton({ link, t, fontCss }) {
     height,
     title: link.label,
     desc: `${link.label} button`,
-    fontCss,
+    fontCss: '',
     body,
     t
   });

@@ -4,8 +4,9 @@
   <desc id="contributions-card-desc">Contribution calendar for KrrishKhurana06 requires GITHUB_TOKEN.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#0284C7" />
+      <stop offset="0%" stop-color="#6D4AFF" />
+      <stop offset="55%" stop-color="#1D6FE8" />
+      <stop offset="100%" stop-color="#0891B2" />
     </linearGradient>
     
   </defs>
@@ -72,36 +73,36 @@
   </style>
   
   
-  <rect x="0.5" y="0.5" width="839" height="249" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="249" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
   <rect x="1" y="1" width="838" height="4" rx="2" fill="url(#accent-grad)" opacity="0.9" />
   
-  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#7C3AED" letter-spacing="1.4">07 // CONTRIBUTION CALENDAR</text>
-  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">Contributions &amp; Streak Activity</text>
-  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656D76">REQUIRES GITHUB_TOKEN • @KrrishKhurana06</text>
+  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#6D4AFF" letter-spacing="1.4">07 // CONTRIBUTION CALENDAR</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Contributions &amp; Streak Activity</text>
+  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">REQUIRES GITHUB_TOKEN • @KrrishKhurana06</text>
   
     <g>
-      <rect x="28" y="76" width="784" height="100" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="4 4" />
-      <text x="420" y="122" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1F2328">Contribution calendar unavailable without GITHUB_TOKEN</text>
-      <text x="420" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656D76">Live GraphQL calendar &amp; streaks are populated automatically in GitHub Actions.</text>
+      <rect x="28" y="76" width="784" height="100" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="420" y="122" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0F172A">Contribution calendar unavailable without GITHUB_TOKEN</text>
+      <text x="420" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Live GraphQL calendar &amp; streaks are populated automatically in GitHub Actions.</text>
     </g>
   
       <g class="anim-fade" style="animation-delay: 0.25s">
-        <rect x="28" y="190" width="252" height="44" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+        <rect x="28" y="190" width="252" height="44" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
         
-        <text x="44" y="210" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#656D76">N/A</text>
-        <text x="44" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#656D76">Total Contributions (1Y)</text>
+        <text x="44" y="210" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#64748B">N/A</text>
+        <text x="44" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Total Contributions (1Y)</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.33s">
-        <rect x="294" y="190" width="252" height="44" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+        <rect x="294" y="190" width="252" height="44" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
         
-        <text x="310" y="210" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#656D76">N/A</text>
-        <text x="310" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#656D76">Current Streak</text>
+        <text x="310" y="210" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#64748B">N/A</text>
+        <text x="310" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Current Streak</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.41s">
-        <rect x="560" y="190" width="252" height="44" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+        <rect x="560" y="190" width="252" height="44" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
         
-        <text x="576" y="210" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#656D76">N/A</text>
-        <text x="576" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#656D76">Longest Streak</text>
+        <text x="576" y="210" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#64748B">N/A</text>
+        <text x="576" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Longest Streak</text>
       </g>
   
 </svg>

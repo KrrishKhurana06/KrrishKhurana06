@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="295" viewBox="0 0 840 295" role="img" aria-labelledby="projects-card-title projects-card-desc">
-  <title id="projects-card-title">Featured GitHub Repositories</title>
-  <desc id="projects-card-desc">Featured repositories by KrrishKhurana06: HRMS-AI-CHATBOT, InterviewAI-, ResumeIQ.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="74" viewBox="0 0 840 74" role="img" aria-labelledby="projects-header-title projects-header-desc">
+  <title id="projects-header-title">Featured GitHub Repositories</title>
+  <desc id="projects-header-desc">Featured repositories header for KrrishKhurana06.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#0284C7" />
+      <stop offset="0%" stop-color="#6D4AFF" />
+      <stop offset="55%" stop-color="#1D6FE8" />
+      <stop offset="100%" stop-color="#0891B2" />
     </linearGradient>
     
   </defs>
@@ -48,51 +49,11 @@
   </style>
   
   
-  <rect x="0.5" y="0.5" width="839" height="294" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="73" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
   <rect x="1" y="1" width="838" height="4" rx="2" fill="url(#accent-grad)" opacity="0.9" />
   
-  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#7C3AED" letter-spacing="1.4">08 // FEATURED REPOSITORIES</text>
-  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">Real Projects from GitHub</text>
-  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656D76">LIVE REPOS • @KrrishKhurana06</text>
-  
-      <g class="anim-fade" style="animation-delay: 0.10s">
-        <rect x="28" y="76" width="250" height="196" rx="11" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
-        <g transform="translate(42, 90)">
-      <rect width="80" height="20" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
-      <text x="40" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#1F2328">JavaScript</text>
-    </g>
-        <circle cx="132" cy="100" r="4" fill="#F7DF1E" />
-        <text x="42" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#1F2328">HRMS-AI-CHATBOT</text>
-        <text x="42" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">An intelligent enterprise HR</text><text x="42" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">assistant grounded in company</text><text x="42" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">documents.</text>
-        <line x1="42" y1="236" x2="264" y2="236" stroke="#D0D7DE" stroke-width="1" />
-        <text x="42" y="256" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7C3AED">★ 1   ⑂ 0</text>
-        <text x="264" y="256" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#656D76">2026-12</text>
-      </g>
-      <g class="anim-fade" style="animation-delay: 0.19s">
-        <rect x="295" y="76" width="250" height="196" rx="11" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
-        <g transform="translate(309, 90)">
-      <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#1F2328">HTML</text>
-    </g>
-        <circle cx="367" cy="100" r="4" fill="#E34F26" />
-        <text x="309" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#1F2328">InterviewAI-</text>
-        <text x="309" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">InterviewAI – AI-Powered Interview</text><text x="309" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">Simulator Developed an AI-powered</text><text x="309" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">mock interview platform that</text><text x="309" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">simulates technical and behavioral</text>
-        <line x1="309" y1="236" x2="531" y2="236" stroke="#D0D7DE" stroke-width="1" />
-        <text x="309" y="256" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7C3AED">★ 0   ⑂ 0</text>
-        <text x="531" y="256" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#656D76">2026-07</text>
-      </g>
-      <g class="anim-fade" style="animation-delay: 0.28s">
-        <rect x="562" y="76" width="250" height="196" rx="11" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
-        <g transform="translate(576, 90)">
-      <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#1F2328">HTML</text>
-    </g>
-        <circle cx="634" cy="100" r="4" fill="#E34F26" />
-        <text x="576" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#1F2328">ResumeIQ</text>
-        <text x="576" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">ResumeIQ is an AI-powered Resume</text><text x="576" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">Intelligence Platform that</text><text x="576" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">analyzes resumes with ATS scoring,</text><text x="576" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">recruiter simulation, JD matching,</text>
-        <line x1="576" y1="236" x2="798" y2="236" stroke="#D0D7DE" stroke-width="1" />
-        <text x="576" y="256" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7C3AED">★ 0   ⑂ 0</text>
-        <text x="798" y="256" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#656D76">2026-06</text>
-      </g>
+  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#6D4AFF" letter-spacing="1.4">08 // FEATURED REPOSITORIES</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Real Projects from GitHub</text>
+  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">LIVE REPOS • @KrrishKhurana06</text>
   
 </svg>

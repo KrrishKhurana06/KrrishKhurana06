@@ -10,13 +10,13 @@ import {
 function levelColor(level, t, isDark) {
   switch (level) {
     case 'FIRST_QUARTILE':
-      return isDark ? '#3B2066' : '#DDD6FE';
+      return isDark ? '#26214D' : '#DDD6FE';
     case 'SECOND_QUARTILE':
-      return isDark ? '#5B21B6' : '#A78BFA';
+      return isDark ? '#4B38A8' : '#A78BFA';
     case 'THIRD_QUARTILE':
-      return isDark ? '#7C3AED' : '#7C3AED';
+      return t.accent;
     case 'FOURTH_QUARTILE':
-      return t.accent2;
+      return t.cyan || t.accent2;
     default:
       return t.grid;
   }

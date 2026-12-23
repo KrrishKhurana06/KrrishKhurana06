@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" role="img" aria-labelledby="activity-card-title activity-card-desc">
-  <title id="activity-card-title">Git Activity Timeline</title>
-  <desc id="activity-card-desc">Git log graph timeline showing 5 recent events for KrrishKhurana06.</desc>
+  <title id="activity-card-title">Recent GitHub Activity</title>
+  <desc id="activity-card-desc">Timeline showing 5 recent public GitHub events for KrrishKhurana06.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A78BFA" />
-      <stop offset="100%" stop-color="#38BDF8" />
+      <stop offset="0%" stop-color="#8257F5" />
+      <stop offset="55%" stop-color="#2878F0" />
+      <stop offset="100%" stop-color="#20C8E8" />
     </linearGradient>
     
   </defs>
@@ -37,7 +38,7 @@
     }
     .anim-fade { animation: fadeUp 0.55s ease-out both; }
     
-    .head-pulse { animation: pulseSoft 1.8s ease-in-out infinite; }
+    .head-pulse { animation: pulseSoft 2.4s ease-in-out infinite; }
   
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -50,68 +51,83 @@
   </style>
   
   
-  <rect x="0.5" y="0.5" width="839" height="289" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="289" rx="14" fill="#090B12" stroke="#293244" stroke-width="1" />
   <rect x="1" y="1" width="838" height="4" rx="2" fill="url(#accent-grad)" opacity="0.9" />
   
-  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1.4">03 // GIT LOG --GRAPH</text>
-  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">Recent Git Activity Timeline</text>
-  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">LIVE PUBLIC EVENTS</text>
-  <g><line x1="48" y1="88" x2="48" y2="240" stroke="#A78BFA" stroke-width="2" /></g>
+  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#8257F5" letter-spacing="1.4">03 // RECENT GITHUB ACTIVITY</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E8EDF7">Recent GitHub Activity</text>
+  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">LIVE PUBLIC EVENTS</text>
+  <g><line x1="48" y1="88" x2="48" y2="240" stroke="#293244" stroke-width="2" /></g>
   
-      <g class="anim-fade" style="animation-delay: 0.10s">
-        <circle cx="48" cy="88" r="5.5" fill="#0D1117" stroke="#A78BFA" stroke-width="2.5" />
-        <circle cx="48" cy="88" r="2.2" fill="#38BDF8" class="head-pulse" />
-        <text x="94" y="92" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">5453749</text>
-        <g transform="translate(162, 77)">
-      <rect width="130" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">huggingface/tra...</text>
+      <g class="anim-fade" style="animation-delay: 0.08s">
+        <circle cx="48" cy="88" r="5" fill="#090B12" stroke="#8257F5" stroke-width="2.5" />
+        <circle cx="48" cy="88" r="2" fill="#20C8E8" class="head-pulse" />
+        <g transform="translate(68, 78)">
+      <rect width="48" height="20" rx="10" fill="#171B27" stroke="#8257F5" stroke-width="1" />
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8257F5">STAR</text>
     </g>
-        <text x="302" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F0F6FC">Forked huggingface/transformers</text>
-        <text x="812" y="92" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">2026-12-23</text>
+        <g transform="translate(124, 78)">
+      <rect width="111" height="20" rx="10" fill="#111522" stroke="#293244" stroke-width="1" />
+      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">KrrishKhurana06</text>
+    </g>
+        <text x="245" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#929BAD">Starred KrrishKhurana06/KrrishKhurana06</text>
+        <text x="812" y="92" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">2026-12-23</text>
       </g>
-      <g class="anim-fade" style="animation-delay: 0.19s">
-        <circle cx="48" cy="126" r="5.5" fill="#0D1117" stroke="#A78BFA" stroke-width="2.5" />
+      <g class="anim-fade" style="animation-delay: 0.16s">
+        <circle cx="48" cy="126" r="5" fill="#090B12" stroke="#8257F5" stroke-width="2.5" />
         
-        <text x="94" y="130" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">9689216</text>
-        <g transform="translate(162, 115)">
-      <rect width="111" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">KrrishKhurana06</text>
+        <g transform="translate(68, 116)">
+      <rect width="48" height="20" rx="10" fill="#171B27" stroke="#8257F5" stroke-width="1" />
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8257F5">FORK</text>
     </g>
-        <text x="283" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F0F6FC">Push to KrrishKhurana06</text>
-        <text x="812" y="130" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">2026-12-18</text>
+        <g transform="translate(124, 116)">
+      <rect width="130" height="20" rx="10" fill="#111522" stroke="#293244" stroke-width="1" />
+      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">huggingface/tra...</text>
+    </g>
+        <text x="264" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#929BAD">Forked huggingface/transformers</text>
+        <text x="812" y="130" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">2026-12-23</text>
       </g>
-      <g class="anim-fade" style="animation-delay: 0.28s">
-        <circle cx="48" cy="164" r="5.5" fill="#0D1117" stroke="#A78BFA" stroke-width="2.5" />
+      <g class="anim-fade" style="animation-delay: 0.24s">
+        <circle cx="48" cy="164" r="5" fill="#090B12" stroke="#8257F5" stroke-width="2.5" />
         
-        <text x="94" y="168" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">2777537</text>
-        <g transform="translate(162, 153)">
-      <rect width="111" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">KrrishKhurana06</text>
+        <g transform="translate(68, 154)">
+      <rect width="48" height="20" rx="10" fill="#171B27" stroke="#8257F5" stroke-width="1" />
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8257F5">EVENT</text>
     </g>
-        <text x="283" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F0F6FC">Push to KrrishKhurana06</text>
-        <text x="812" y="168" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">2026-12-18</text>
+        <g transform="translate(124, 154)">
+      <rect width="130" height="20" rx="10" fill="#111522" stroke="#293244" stroke-width="1" />
+      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">huggingface/tra...</text>
+    </g>
+        <text x="264" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#929BAD">IssueCommentEvent on huggingface/transformers</text>
+        <text x="812" y="168" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">2026-12-23</text>
       </g>
-      <g class="anim-fade" style="animation-delay: 0.37s">
-        <circle cx="48" cy="202" r="5.5" fill="#0D1117" stroke="#A78BFA" stroke-width="2.5" />
+      <g class="anim-fade" style="animation-delay: 0.32s">
+        <circle cx="48" cy="202" r="5" fill="#090B12" stroke="#8257F5" stroke-width="2.5" />
         
-        <text x="94" y="206" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">3198177</text>
-        <g transform="translate(162, 191)">
-      <rect width="111" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">KrrishKhurana06</text>
+        <g transform="translate(68, 192)">
+      <rect width="48" height="20" rx="10" fill="#171B27" stroke="#8257F5" stroke-width="1" />
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8257F5">EVENT</text>
     </g>
-        <text x="283" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F0F6FC">Push to KrrishKhurana06</text>
-        <text x="812" y="206" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">2026-12-18</text>
+        <g transform="translate(124, 192)">
+      <rect width="130" height="20" rx="10" fill="#111522" stroke="#293244" stroke-width="1" />
+      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">run-llama/llama...</text>
+    </g>
+        <text x="264" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#929BAD">IssueCommentEvent on run-llama/llama_index</text>
+        <text x="812" y="206" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">2026-12-23</text>
       </g>
-      <g class="anim-fade" style="animation-delay: 0.46s">
-        <circle cx="48" cy="240" r="5.5" fill="#0D1117" stroke="#A78BFA" stroke-width="2.5" />
+      <g class="anim-fade" style="animation-delay: 0.40s">
+        <circle cx="48" cy="240" r="5" fill="#090B12" stroke="#8257F5" stroke-width="2.5" />
         
-        <text x="94" y="244" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">6105495</text>
-        <g transform="translate(162, 229)">
-      <rect width="111" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">KrrishKhurana06</text>
+        <g transform="translate(68, 230)">
+      <rect width="48" height="20" rx="10" fill="#171B27" stroke="#8257F5" stroke-width="1" />
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#8257F5">PUSH</text>
     </g>
-        <text x="283" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#F0F6FC">Push to KrrishKhurana06</text>
-        <text x="812" y="244" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">2026-12-18</text>
+        <g transform="translate(124, 230)">
+      <rect width="111" height="20" rx="10" fill="#111522" stroke="#293244" stroke-width="1" />
+      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">KrrishKhurana06</text>
+    </g>
+        <text x="245" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#929BAD">Pushed 1 commit to KrrishKhurana06</text>
+        <text x="812" y="244" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">2026-12-18</text>
       </g>
   
 </svg>

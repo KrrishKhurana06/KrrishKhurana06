@@ -9,7 +9,7 @@ import { renderStack } from './renderers/stack.mjs';
 import { renderStats } from './renderers/stats.mjs';
 import { renderLanguages } from './renderers/languages.mjs';
 import { renderContributions } from './renderers/contributions.mjs';
-import { renderProjects } from './renderers/projects.mjs';
+import { getFeaturedRepos, renderProjectCard, renderProjectsHeader } from './renderers/projects.mjs';
 import { renderFooter, renderFooterButton } from './renderers/footer.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -26,7 +26,7 @@ const CARDS = [
   { id: '05-stats', render: renderStats },
   { id: '06-languages', render: renderLanguages },
   { id: '07-contributions', render: renderContributions },
-  { id: '08-projects', render: renderProjects },
+  { id: '08-projects', render: renderProjectsHeader },
   { id: '09-footer', render: renderFooter }
 ];
 
@@ -61,11 +61,23 @@ async function main() {
     }
   }
 
+  const repos = getFeaturedRepos(data, config);
+  for (let idx = 0; idx < repos.length; idx += 1) {
+    const repo = repos[idx];
+    for (const themeName of themes) {
+      const t = config.theme[themeName];
+      const svg = renderProjectCard({ repo, idx, config, t, fontCss });
+      const outPath = path.join(CARDS_DIR, `08-proj-${idx + 1}-${themeName}.svg`);
+      await fs.writeFile(outPath, svg, 'utf8');
+      count += 1;
+    }
+  }
+
   for (const link of (config.profile.links || []).slice(0, 3)) {
     const slug = String(link.label).toLowerCase();
     for (const themeName of themes) {
       const t = config.theme[themeName];
-      const svg = renderFooterButton({ link, t, fontCss });
+      const svg = renderFooterButton({ link, t, fontCss: '' });
       const outPath = path.join(CARDS_DIR, `09-btn-${slug}-${themeName}.svg`);
       await fs.writeFile(outPath, svg, 'utf8');
       count += 1;

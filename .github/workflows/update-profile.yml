@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-cards
+  cancel-in-progress: false
+
 jobs:
   update-cards:
     runs-on: ubuntu-latest
@@ -32,6 +36,9 @@ jobs:
 
       - name: Validate generated SVGs
         run: npm run validate
+
+      - name: Run automated tests
+        run: npm test
 
       - name: Commit updated SVG cards
         run: |

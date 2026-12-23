@@ -4,8 +4,9 @@
   <desc id="about-card-desc">B.Tech CSE (AI &amp; ML) student at SRM Institute of Science and Technology, 2024-2028. I&#39;m a B.Tech Computer Science Engineering student specializing in AI and Machine Learning, working toward a career as an AI/ML engineer who ships real software. My interests sit where Generative AI meets engineering: LLM applications, retrieval-augmented generation (RAG), and the full-stack systems that put them in front of users, from FastAPI services to React interfaces. Away from the editor, I&#39;m Management Lead at the Computer Society of India (CSI). I&#39;m currently looking for AI/ML internships.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A78BFA" />
-      <stop offset="100%" stop-color="#38BDF8" />
+      <stop offset="0%" stop-color="#8257F5" />
+      <stop offset="55%" stop-color="#2878F0" />
+      <stop offset="100%" stop-color="#20C8E8" />
     </linearGradient>
     
   </defs>
@@ -48,35 +49,35 @@
   </style>
   
   
-  <rect x="0.5" y="0.5" width="839" height="249" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="249" rx="14" fill="#090B12" stroke="#293244" stroke-width="1" />
   <rect x="1" y="1" width="838" height="4" rx="2" fill="url(#accent-grad)" opacity="0.9" />
   
-  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1.4">02 // ABOUT &amp; LEADERSHIP</text>
-  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">B.Tech CSE (AI &amp; ML) • SRMIST (2024–2028)</text>
-  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B949E">SRMIST • CSI LEAD</text>
+  <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#8257F5" letter-spacing="1.4">02 // ABOUT &amp; LEADERSHIP</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E8EDF7">B.Tech CSE (AI &amp; ML) • SRMIST (2024–2028)</text>
+  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">SRMIST • CSI LEAD</text>
   <g class="anim-fade" style="animation-delay: 0.1s">
-    <text x="28" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">I&#39;m a B.Tech Computer Science Engineering student specializing in</text>
-  <text x="28" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">AI and Machine Learning, working toward a career as an AI/ML</text>
-  <text x="28" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">My interests sit where Generative AI meets engineering: LLM</text>
-  <text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">applications, retrieval-augmented generation (RAG), and the</text>
-  <text x="28" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#F0F6FC">Away from the editor, I&#39;m Management Lead at the Computer Society</text>
-  <text x="28" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#F0F6FC">of India (CSI). I&#39;m currently looking for AI/ML internships.</text>
+    <text x="28" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#697487">I&#39;m a B.Tech Computer Science Engineering student specializing in</text>
+  <text x="28" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#697487">AI and Machine Learning, working toward a career as an AI/ML</text>
+  <text x="28" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#697487">My interests sit where Generative AI meets engineering: LLM</text>
+  <text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#697487">applications, retrieval-augmented generation (RAG), and the</text>
+  <text x="28" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E8EDF7">Away from the editor, I&#39;m Management Lead at the Computer Society</text>
+  <text x="28" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#E8EDF7">of India (CSI). I&#39;m currently looking for AI/ML internships.</text>
   </g>
   
       <g class="anim-fade" style="animation-delay: 0.15s">
-        <rect x="572" y="78" width="240" height="44" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="586" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#A78BFA">~50</text>
-        <text x="676" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">members coordinated at CSI</text>
+        <rect x="572" y="78" width="240" height="44" rx="8" fill="#111522" stroke="#293244" stroke-width="1" />
+        <text x="586" y="105" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#8257F5">~50</text>
+        <text x="676" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#697487">members coordinated at CSI</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.25s">
-        <rect x="572" y="130" width="240" height="44" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="586" y="157" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#38BDF8">500+</text>
-        <text x="676" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">event participants reached</text>
+        <rect x="572" y="130" width="240" height="44" rx="8" fill="#111522" stroke="#293244" stroke-width="1" />
+        <text x="586" y="157" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#2878F0">500+</text>
+        <text x="676" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#697487">event participants reached</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.35s">
-        <rect x="572" y="182" width="240" height="44" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
-        <text x="586" y="209" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#F0F6FC">2024-2028</text>
-        <text x="676" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">B.Tech CSE (AI &amp; ML)</text>
+        <rect x="572" y="182" width="240" height="44" rx="8" fill="#111522" stroke="#293244" stroke-width="1" />
+        <text x="586" y="209" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#E8EDF7">2024-2028</text>
+        <text x="676" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#697487">B.Tech CSE (AI &amp; ML)</text>
       </g>
   
 </svg>

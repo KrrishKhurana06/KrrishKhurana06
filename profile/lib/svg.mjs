@@ -109,7 +109,8 @@ export function svgDocument({ id, width, height, title, desc, fontCss = '', styl
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${t.accent}" />
-      <stop offset="100%" stop-color="${t.accent2}" />
+      <stop offset="55%" stop-color="${t.accent2}" />
+      <stop offset="100%" stop-color="${t.cyan || t.accent2}" />
     </linearGradient>
     ${defs}
   </defs>

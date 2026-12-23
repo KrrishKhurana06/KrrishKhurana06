@@ -204,57 +204,47 @@ function finalizeLanguagePercentages(totals, grandTotal) {
   }));
 }
 
-function parseEventsToGitLog(events, username) {
+function parseEventsToActivity(events, username) {
   const entries = [];
+  const seen = new Set();
+
   for (const ev of events) {
-    if (entries.length >= 6) break;
+    if (entries.length >= 5) break;
     const repo = (ev.repo?.name || `${username}/repo`).replace(`${username}/`, '');
     const date = (ev.created_at || '').slice(0, 10);
-    const sha = (ev.id || '').slice(-7).padStart(7, '0');
+    let kind = 'EVENT';
+    let message = `${ev.type} on ${repo}`;
+    let type = 'commit';
 
     if (ev.type === 'PushEvent') {
       const commits = ev.payload?.commits || [];
-      const msg = commits[0]?.message?.split('\n')[0] || `Push to ${repo}`;
-      const branch = (ev.payload?.ref || 'refs/heads/main').replace('refs/heads/', '');
-      entries.push({
-        sha: (commits[0]?.sha || sha).slice(0, 7),
-        repo,
-        branch,
-        message: msg.slice(0, 56),
-        date,
-        type: 'commit'
-      });
+      const count = ev.payload?.size || commits.length || 1;
+      const msg = commits[0]?.message?.split('\n')[0] || `Pushed ${count} commit${count === 1 ? '' : 's'} to ${repo}`;
+      kind = 'PUSH';
+      message = msg.slice(0, 56);
+      type = 'commit';
     } else if (ev.type === 'CreateEvent') {
-      const refType = ev.payload?.ref_type || 'branch';
-      entries.push({
-        sha,
-        repo,
-        branch: ev.payload?.ref || 'main',
-        message: `Create ${refType} in ${repo}`.slice(0, 56),
-        date,
-        type: 'branch'
-      });
+      const refType = ev.payload?.ref_type || 'repository';
+      kind = 'CREATE';
+      message = `Created ${refType}${ev.payload?.ref ? ` (${ev.payload.ref})` : ''} in ${repo}`.slice(0, 56);
+      type = 'branch';
     } else if (ev.type === 'PullRequestEvent') {
       const action = ev.payload?.action || 'opened';
       const title = ev.payload?.pull_request?.title || `Pull request in ${repo}`;
-      entries.push({
-        sha,
-        repo,
-        branch: 'pr',
-        message: `${action}: ${title}`.slice(0, 56),
-        date,
-        type: 'merge'
-      });
+      kind = 'PR';
+      message = `${action}: ${title}`.slice(0, 56);
+      type = 'merge';
     } else if (ev.type === 'WatchEvent' || ev.type === 'ForkEvent') {
-      entries.push({
-        sha,
-        repo,
-        branch: 'main',
-        message: `${ev.type === 'ForkEvent' ? 'Forked' : 'Starred'} ${ev.repo?.name || repo}`.slice(0, 56),
-        date,
-        type: 'tag'
-      });
+      kind = ev.type === 'ForkEvent' ? 'FORK' : 'STAR';
+      message = `${ev.type === 'ForkEvent' ? 'Forked' : 'Starred'} ${ev.repo?.name || repo}`.slice(0, 56);
+      type = 'tag';
     }
+
+    const dedupeKey = `${kind}:${repo}:${message}:${date}`;
+    if (seen.has(dedupeKey)) continue;
+    seen.add(dedupeKey);
+
+    entries.push({ kind, repo, message, date, type });
   }
   return entries;
 }
@@ -285,13 +275,16 @@ async function fetchAndEmbedAvatar(avatarUrl) {
   }
 
   const meta = await sharp(imgBuffer).metadata();
-  const mime = meta.format === 'jpeg' ? 'image/jpeg' : 'image/png';
-  const dataUri = `data:${mime};base64,${imgBuffer.toString('base64')}`;
+  const optimized = await sharp(imgBuffer)
+    .resize(320, 320, { fit: 'cover', position: 'centre' })
+    .jpeg({ quality: 90, mozjpeg: true })
+    .toBuffer();
+  const dataUri = `data:image/jpeg;base64,${optimized.toString('base64')}`;
 
   return {
     source: avatarUrl || 'profile/avatar.png',
-    width: meta.width || 420,
-    height: meta.height || 420,
+    width: meta.width || 460,
+    height: meta.height || 460,
     format: meta.format || 'png',
     dataUri
   };
@@ -380,7 +373,7 @@ async function main() {
       `https://api.github.com/users/${username}/events/public?per_page=30`,
       token ? { Authorization: `Bearer ${token}` } : {}
     );
-    events = parseEventsToGitLog(rawEvents, username);
+    events = parseEventsToActivity(rawEvents, username);
   } catch (err) {
     console.warn(`Warning: failed to fetch public events: ${err.message}`);
   }

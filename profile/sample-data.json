@@ -34,6 +34,7 @@
   "repositories": [
     { "name": "hrms-ai-chatbot", "stars": 34, "forks": 7, "language": "Python", "description": "Document-grounded RAG HR assistant" },
     { "name": "jobpilot-ai", "stars": 21, "forks": 4, "language": "TypeScript", "description": "AI job search and application tracker" },
+    { "name": "sample-rag-pipeline", "stars": 12, "forks": 2, "language": "Python", "description": "Sample retrieval-augmented generation service" },
     { "name": "KrrishKhurana06", "stars": 3, "forks": 1, "language": "Markdown", "description": "Profile README" }
   ],
   "contributions": {

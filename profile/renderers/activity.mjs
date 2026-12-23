@@ -16,11 +16,10 @@ export function renderActivity({ config, data, t, fontCss }) {
   const isSample = Boolean(data.isSample);
 
   const styles = `
-    .head-pulse { animation: pulseSoft 1.8s ease-in-out infinite; }
+    .head-pulse { animation: pulseSoft 2.4s ease-in-out infinite; }
   `;
 
   const railX = 48;
-  const branchX = 72;
   const rowStart = 88;
   const rowStep = 38;
 
@@ -34,42 +33,47 @@ export function renderActivity({ config, data, t, fontCss }) {
   } else {
     const lineBottom = rowStart + (entries.length - 1) * rowStep;
     graphPaths.push(
-      `<line x1="${railX}" y1="${rowStart}" x2="${railX}" y2="${lineBottom}" stroke="${t.accent}" stroke-width="2" />`
+      `<line x1="${railX}" y1="${rowStart}" x2="${railX}" y2="${lineBottom}" stroke="${t.border}" stroke-width="2" />`
     );
 
     entries.forEach((ev, idx) => {
       const y = rowStart + idx * rowStep;
-      const isBranch = ev.type === 'branch' || ev.type === 'merge';
-      const nodeX = isBranch ? branchX : railX;
-      const nodeColor = isBranch ? t.accent2 : t.accent;
+      const kind = ev.kind || (ev.type === 'branch' ? 'CREATE' : ev.type === 'merge' ? 'PR' : 'PUSH');
+      const isAccent2 = kind === 'CREATE' || kind === 'PR';
+      const nodeColor = isAccent2 ? t.cyan || t.accent2 : t.accent;
 
-      if (isBranch) {
-        graphPaths.push(
-          `<path d="M ${railX} ${Math.max(rowStart, y - 18)} C ${railX} ${y - 6}, ${branchX} ${y - 12}, ${branchX} ${y} C ${branchX} ${y + 12}, ${railX} ${y + 6}, ${railX} ${Math.min(lineBottom, y + 18)}" fill="none" stroke="${t.accent2}" stroke-width="2" />`
-        );
-      }
+      const kindPill = pill({
+        x: 68,
+        y: y - 10,
+        text: kind,
+        fill: t.card || t.bgAlt,
+        stroke: nodeColor,
+        textColor: nodeColor,
+        height: 20,
+        fontSize: 9.5
+      });
 
-      const branchBadge = pill({
-        x: 162,
-        y: y - 11,
+      const repoBadge = pill({
+        x: 68 + kindPill.width + 8,
+        y: y - 10,
         text: truncate(ev.repo, 18),
         fill: t.bgAlt,
-        stroke: isBranch ? t.accent2 : t.border,
-        textColor: isBranch ? t.accent2 : t.text,
+        stroke: t.border,
+        textColor: t.text,
         height: 20,
         fontSize: 10
       });
 
-      const msgX = 162 + branchBadge.width + 10;
-      const maxMsgChars = Math.max(24, Math.floor((730 - msgX) / 6.8));
+      const msgX = 68 + kindPill.width + 8 + repoBadge.width + 10;
+      const maxMsgChars = Math.max(22, Math.floor((720 - msgX) / 6.7));
 
       rowsSvg.push(`
-      <g class="anim-fade" style="animation-delay: ${(0.1 + idx * 0.09).toFixed(2)}s">
-        <circle cx="${nodeX}" cy="${y}" r="5.5" fill="${t.bg}" stroke="${nodeColor}" stroke-width="2.5" />
-        ${idx === 0 ? `<circle cx="${nodeX}" cy="${y}" r="2.2" fill="${t.accent2}" class="head-pulse" />` : ''}
-        <text x="94" y="${y + 4}" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" fill="${t.accent}">${esc(ev.sha)}</text>
-        ${branchBadge.svg}
-        <text x="${msgX}" y="${y + 4}" font-family="${FONT_SANS}" font-size="12.5" fill="${t.text}">${esc(truncate(ev.message, maxMsgChars))}</text>
+      <g class="anim-fade" style="animation-delay: ${(0.08 + idx * 0.08).toFixed(2)}s">
+        <circle cx="${railX}" cy="${y}" r="5" fill="${t.bg}" stroke="${nodeColor}" stroke-width="2.5" />
+        ${idx === 0 ? `<circle cx="${railX}" cy="${y}" r="2" fill="${t.cyan || t.accent2}" class="head-pulse" />` : ''}
+        ${kindPill.svg}
+        ${repoBadge.svg}
+        <text x="${msgX}" y="${y + 4}" font-family="${FONT_SANS}" font-size="12.5" fill="${t.secondary || t.muted}">${esc(truncate(ev.message, maxMsgChars))}</text>
         <text x="812" y="${y + 4}" text-anchor="end" font-family="${FONT_MONO}" font-size="11" fill="${t.muted}">${esc(ev.date)}</text>
       </g>`);
     });
@@ -78,9 +82,9 @@ export function renderActivity({ config, data, t, fontCss }) {
   const body = `
   ${cardFrame({ width, height, t })}
   ${sectionHeader({
-    kicker: '03 // GIT LOG --GRAPH',
-    title: 'Recent Git Activity Timeline',
-    rightText: isSample ? 'SAMPLE DATA' : 'LIVE PUBLIC EVENTS',
+    kicker: '03 // RECENT GITHUB ACTIVITY',
+    title: 'Recent GitHub Activity',
+    rightText: isSample ? 'SAMPLE MODE (LOCAL TEST)' : 'LIVE PUBLIC EVENTS',
     t
   })}
   <g>${graphPaths.join('')}</g>
@@ -91,8 +95,8 @@ export function renderActivity({ config, data, t, fontCss }) {
     id: 'activity-card',
     width,
     height,
-    title: 'Git Activity Timeline',
-    desc: `Git log graph timeline showing ${entries.length} recent events for ${config.username}.`,
+    title: 'Recent GitHub Activity',
+    desc: `Timeline showing ${entries.length} recent public GitHub events for ${config.username}.`,
     fontCss,
     styles,
     body,
