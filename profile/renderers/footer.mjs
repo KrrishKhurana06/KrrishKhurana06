@@ -3,13 +3,12 @@ import {
   FONT_SANS,
   cardFrame,
   esc,
-  getSimpleIcon,
   svgDocument
 } from '../lib/svg.mjs';
 
 export function renderFooter({ config, t, themeName, fontCss }) {
   const width = 840;
-  const height = 148;
+  const height = 104;
   const isDark = themeName === 'dark';
 
   const cols = 48;
@@ -49,27 +48,12 @@ export function renderFooter({ config, t, themeName, fontCss }) {
   }
 
   const links = (config.profile.links || []).slice(0, 3);
-  const linkItems = links
-    .map((link, idx) => {
-      const x = 28 + idx * 140;
-      const y = 96;
-      const icon = getSimpleIcon(link.icon);
-      return `
-      <g transform="translate(${x}, ${y})">
-        <rect width="128" height="30" rx="7" fill="${t.bgAlt}" stroke="${t.border}" stroke-width="1" />
-        ${icon ? `<svg x="10" y="7" width="16" height="16" viewBox="0 0 24 24"><path d="${icon.path}" fill="${t.accent}" /></svg>` : ''}
-        <text x="34" y="19" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" fill="${t.text}">${esc(link.label)}</text>
-      </g>`;
-    })
-    .join('');
 
   const body = `
   ${cardFrame({ width, height, t })}
   <g>${squares.join('')}</g>
   <text x="28" y="80" font-family="${FONT_SANS}" font-size="14" font-weight="700" fill="${t.text}">${esc(config.profile.name)} — ${esc(config.profile.status)}</text>
   <text x="812" y="80" text-anchor="end" font-family="${FONT_MONO}" font-size="11" fill="${t.muted}">Auto-refreshed daily via GitHub Actions</text>
-  ${linkItems}
-  <text x="812" y="116" text-anchor="end" font-family="${FONT_MONO}" font-size="11" fill="${t.accent2}">khuranakrrish086@gmail.com</text>
   `;
 
   return svgDocument({

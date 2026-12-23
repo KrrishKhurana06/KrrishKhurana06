@@ -75,9 +75,9 @@
 </picture>
 
 <p>
-  <a href="https://github.com/KrrishKhurana06">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/krrishkhurana06/">LinkedIn</a> ·
-  <a href="mailto:khuranakrrish086@gmail.com">Email</a>
+  <a href="https://github.com/KrrishKhurana06"><img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" height="30" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/krrishkhurana06/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" height="30" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:khuranakrrish086@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" height="30" alt="Email" /></a>
 </p>
 
 </div>
