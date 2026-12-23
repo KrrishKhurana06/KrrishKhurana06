@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="215" viewBox="0 0 840 215" role="img" aria-labelledby="stats-card-title stats-card-desc">
   <title id="stats-card-title">GitHub Statistics</title>
-  <desc id="stats-card-desc">GitHub statistics for KrrishKhurana06: 1 stars, N/A commits, 0 pull requests, 5 public repositories.</desc>
+  <desc id="stats-card-desc">GitHub statistics for KrrishKhurana06: 1 stars, 52 commits, 0 pull requests, 4 public repositories.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6D4AFF" />
@@ -54,7 +54,7 @@
   
   <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#6D4AFF" letter-spacing="1.4">05 // GITHUB STATISTICS</text>
   <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Account &amp; Contribution Metrics</text>
-  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">LIVE REST API • @KrrishKhurana06</text>
+  <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">GITHUB GRAPHQL • @KrrishKhurana06</text>
   
       <g class="anim-fade" style="animation-delay: 0.06s">
         <rect x="28" y="76" width="184" height="56" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
@@ -63,7 +63,7 @@
       </g>
       <g class="anim-fade" style="animation-delay: 0.11s">
         <rect x="228" y="76" width="184" height="56" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-        <text x="242" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#64748B">N/A</text>
+        <text x="242" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#1D6FE8">52</text>
         <text x="242" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Total Commits</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.16s">
@@ -78,12 +78,12 @@
       </g>
       <g class="anim-fade" style="animation-delay: 0.26s">
         <rect x="28" y="144" width="184" height="56" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-        <text x="42" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#0F172A">5</text>
+        <text x="42" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#0F172A">4</text>
         <text x="42" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Public Repos</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.31s">
         <rect x="228" y="144" width="184" height="56" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-        <text x="242" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#64748B">N/A</text>
+        <text x="242" y="170" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#0F172A">0</text>
         <text x="242" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Contributed To</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.36s">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="225" viewBox="0 0 840 225" role="img" aria-labelledby="languages-card-title languages-card-desc">
   <title id="languages-card-title">Programming Language Distribution</title>
-  <desc id="languages-card-desc">Programming languages used by KrrishKhurana06: JavaScript 55.5%, HTML 23.9%, Python 13.2%, CSS 7.4%.</desc>
+  <desc id="languages-card-desc">Programming languages used by KrrishKhurana06: JavaScript 55.6%, HTML 23.8%, Python 13.2%, CSS 7.4%.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8257F5" />
@@ -69,21 +69,21 @@
   <text x="28" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#8257F5" letter-spacing="1.4">06 // PROGRAMMING LANGUAGES</text>
   <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E8EDF7">Language Distribution</text>
   <text x="812" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#697487">BYTE-WEIGHTED • @KrrishKhurana06</text>
-  <g clip-path="url(#lang-bar-clip)" class="bar-grow"><rect x="28" y="78" width="435" height="14" fill="#F7DF1E" /><rect x="463" y="78" width="187" height="14" fill="#E34F26" /><rect x="650" y="78" width="103" height="14" fill="#3572A5" /><rect x="753" y="78" width="59" height="14" fill="#663399" /></g>
+  <g clip-path="url(#lang-bar-clip)" class="bar-grow"><rect x="28" y="78" width="436" height="14" fill="#f1e05a" /><rect x="464" y="78" width="187" height="14" fill="#e34c26" /><rect x="651" y="78" width="103" height="14" fill="#3572A5" /><rect x="754" y="78" width="58" height="14" fill="#663399" /></g>
   
       <g class="anim-fade" style="animation-delay: 0.12s">
-        <circle cx="34" cy="122" r="5" fill="#F7DF1E" />
+        <circle cx="34" cy="122" r="5" fill="#f1e05a" />
         <text x="48" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E8EDF7">JavaScript</text>
         <rect x="203" y="118" width="140" height="7" rx="3.5" fill="#111522" stroke="#293244" stroke-width="0.5" />
-        <rect x="203" y="118" width="78" height="7" rx="3.5" fill="#F7DF1E" class="bar-grow" style="animation-delay: 0.20s" />
-        <text x="410" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#697487">55.5%</text>
+        <rect x="203" y="118" width="78" height="7" rx="3.5" fill="#f1e05a" class="bar-grow" style="animation-delay: 0.20s" />
+        <text x="410" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#697487">55.6%</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.19s">
-        <circle cx="436" cy="122" r="5" fill="#E34F26" />
+        <circle cx="436" cy="122" r="5" fill="#e34c26" />
         <text x="450" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E8EDF7">HTML</text>
         <rect x="605" y="118" width="140" height="7" rx="3.5" fill="#111522" stroke="#293244" stroke-width="0.5" />
-        <rect x="605" y="118" width="33" height="7" rx="3.5" fill="#E34F26" class="bar-grow" style="animation-delay: 0.27s" />
-        <text x="812" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#697487">23.9%</text>
+        <rect x="605" y="118" width="33" height="7" rx="3.5" fill="#e34c26" class="bar-grow" style="animation-delay: 0.27s" />
+        <text x="812" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#697487">23.8%</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.26s">
         <circle cx="34" cy="154" r="5" fill="#3572A5" />
