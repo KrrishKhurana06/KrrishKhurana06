@@ -61,7 +61,7 @@
       <rect width="80" height="20" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
       <text x="40" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">JavaScript</text>
     </g>
-        <circle cx="132" cy="100" r="4" fill="#F7DF1E" />
+        <circle cx="132" cy="100" r="4" fill="#f1e05a" />
         <text x="42" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#F0F6FC">HRMS-AI-CHATBOT</text>
         <text x="42" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">An intelligent enterprise HR</text><text x="42" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">assistant grounded in company</text><text x="42" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">documents.</text>
         <line x1="42" y1="236" x2="264" y2="236" stroke="#30363D" stroke-width="1" />
@@ -74,7 +74,7 @@
       <rect width="48" height="20" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
       <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">HTML</text>
     </g>
-        <circle cx="367" cy="100" r="4" fill="#E34F26" />
+        <circle cx="367" cy="100" r="4" fill="#e34c26" />
         <text x="309" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#F0F6FC">InterviewAI-</text>
         <text x="309" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">InterviewAI – AI-Powered Interview</text><text x="309" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Simulator Developed an AI-powered</text><text x="309" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">mock interview platform that</text><text x="309" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">simulates technical and behavioral</text>
         <line x1="309" y1="236" x2="531" y2="236" stroke="#30363D" stroke-width="1" />
@@ -87,7 +87,7 @@
       <rect width="48" height="20" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
       <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F0F6FC">HTML</text>
     </g>
-        <circle cx="634" cy="100" r="4" fill="#E34F26" />
+        <circle cx="634" cy="100" r="4" fill="#e34c26" />
         <text x="576" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#F0F6FC">ResumeIQ</text>
         <text x="576" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">ResumeIQ is an AI-powered Resume</text><text x="576" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Intelligence Platform that</text><text x="576" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">analyzes resumes with ATS scoring,</text><text x="576" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">recruiter simulation, JD matching,</text>
         <line x1="576" y1="236" x2="798" y2="236" stroke="#30363D" stroke-width="1" />
