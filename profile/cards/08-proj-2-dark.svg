@@ -59,8 +59,8 @@
     <text x="16" y="58" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#E8EDF7">InterviewAI-</text>
     <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">InterviewAI – AI-Powered Interview</text><text x="16" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">Simulator Developed an AI-powered</text><text x="16" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">mock interview platform that</text><text x="16" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">simulates technical and behavioral</text>
     <line x1="16" y1="160" x2="252" y2="160" stroke="#293244" stroke-width="1" />
-    <text x="16" y="180" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8257F5">★ 0   ⑂ 0</text>
-    <text x="252" y="180" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#697487">2026-07</text>
+    <text x="16" y="180" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8257F5">★ 1   ⑂ 0</text>
+    <text x="252" y="180" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#697487">2026-12</text>
   </g>
   
 </svg>

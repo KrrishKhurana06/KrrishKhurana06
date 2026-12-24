@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="268" height="196" viewBox="0 0 268 196" role="img" aria-labelledby="project-card-3-title project-card-3-desc">
-  <title id="project-card-3-title">ResumeIQ</title>
-  <desc id="project-card-3-desc">ResumeIQ (HTML) — ResumeIQ is an AI-powered Resume Intelligence Platform that analyzes resumes with ATS scoring, recruiter simulation, JD matching, skill-gap detection, salary estimation, career roadmaps, resume heatmaps, and AI-powered improvement suggestions. Features an interactive dashboard, modern UI, analytics, and exportable reports for job seekers.</desc>
+  <title id="project-card-3-title">HRMS-AI-CHATBOT</title>
+  <desc id="project-card-3-desc">HRMS-AI-CHATBOT (JavaScript) — An intelligent enterprise HR assistant grounded in company documents.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8257F5" />
@@ -52,15 +52,15 @@
   <rect x="1" y="1" width="266" height="3" rx="1.5" fill="url(#accent-grad)" opacity="0.85" />
   <g class="anim-fade" style="animation-delay: 0.24s">
     <g transform="translate(16, 16)">
-      <rect width="48" height="20" rx="10" fill="#090B12" stroke="#293244" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">HTML</text>
+      <rect width="80" height="20" rx="10" fill="#090B12" stroke="#293244" stroke-width="1" />
+      <text x="40" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#E8EDF7">JavaScript</text>
     </g>
-    <circle cx="74" cy="26" r="4" fill="#e34c26" />
-    <text x="16" y="58" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#E8EDF7">ResumeIQ</text>
-    <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">ResumeIQ is an AI-powered Resume</text><text x="16" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">Intelligence Platform that analyzes</text><text x="16" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">resumes with ATS scoring, recruiter</text><text x="16" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">simulation, JD matching, skill-gap</text>
+    <circle cx="106" cy="26" r="4" fill="#f1e05a" />
+    <text x="16" y="58" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#E8EDF7">HRMS-AI-CHATBOT</text>
+    <text x="16" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">An intelligent enterprise HR</text><text x="16" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">assistant grounded in company</text><text x="16" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#929BAD">documents.</text>
     <line x1="16" y1="160" x2="252" y2="160" stroke="#293244" stroke-width="1" />
-    <text x="16" y="180" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8257F5">★ 0   ⑂ 0</text>
-    <text x="252" y="180" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#697487">2026-06</text>
+    <text x="16" y="180" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8257F5">★ 2   ⑂ 0</text>
+    <text x="252" y="180" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#697487">2026-12</text>
   </g>
   
 </svg>
