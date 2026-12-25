@@ -64,27 +64,27 @@
         <circle cx="48" cy="88" r="2" fill="#0891B2" class="head-pulse" />
         <g transform="translate(68, 78)">
       <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">STAR</text>
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">PUSH</text>
     </g>
         <g transform="translate(124, 78)">
       <rect width="111" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
       <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">KrrishKhurana06</text>
     </g>
-        <text x="245" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Starred KrrishKhurana06/KrrishKhurana06</text>
+        <text x="245" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Pushed 1 commit to KrrishKhurana06</text>
         <text x="812" y="92" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">2026-12-23</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.16s">
-        <circle cx="48" cy="126" r="5" fill="#F8FAFC" stroke="#6D4AFF" stroke-width="2.5" />
+        <circle cx="48" cy="126" r="5" fill="#F8FAFC" stroke="#0891B2" stroke-width="2.5" />
         
         <g transform="translate(68, 116)">
-      <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">FORK</text>
+      <rect width="53" height="20" rx="10" fill="#FFFFFF" stroke="#0891B2" stroke-width="1" />
+      <text x="26.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0891B2">CREATE</text>
     </g>
-        <g transform="translate(124, 116)">
-      <rect width="130" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">huggingface/tra...</text>
+        <g transform="translate(129, 116)">
+      <rect width="92" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
+      <text x="46" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">transformers</text>
     </g>
-        <text x="264" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Forked huggingface/transformers</text>
+        <text x="231" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Created branch (fix/torchao-mixtral-moe-quantization) in</text>
         <text x="812" y="130" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">2026-12-23</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.24s">
@@ -92,13 +92,13 @@
         
         <g transform="translate(68, 154)">
       <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">EVENT</text>
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">STAR</text>
     </g>
         <g transform="translate(124, 154)">
-      <rect width="130" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">huggingface/tra...</text>
+      <rect width="111" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
+      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">KrrishKhurana06</text>
     </g>
-        <text x="264" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">IssueCommentEvent on huggingface/transformers</text>
+        <text x="245" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Starred KrrishKhurana06/KrrishKhurana06</text>
         <text x="812" y="168" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">2026-12-23</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.32s">
@@ -106,13 +106,13 @@
         
         <g transform="translate(68, 192)">
       <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">EVENT</text>
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">FORK</text>
     </g>
         <g transform="translate(124, 192)">
       <rect width="130" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">run-llama/llama...</text>
+      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">huggingface/tra...</text>
     </g>
-        <text x="264" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">IssueCommentEvent on run-llama/llama_index</text>
+        <text x="264" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Forked huggingface/transformers</text>
         <text x="812" y="206" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">2026-12-23</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.40s">
@@ -120,14 +120,14 @@
         
         <g transform="translate(68, 230)">
       <rect width="48" height="20" rx="10" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="1" />
-      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">PUSH</text>
+      <text x="24" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#6D4AFF">EVENT</text>
     </g>
         <g transform="translate(124, 230)">
-      <rect width="111" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-      <text x="55.5" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">KrrishKhurana06</text>
+      <rect width="130" height="20" rx="10" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
+      <text x="65" y="14" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">huggingface/tra...</text>
     </g>
-        <text x="245" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Pushed 1 commit to KrrishKhurana06</text>
-        <text x="812" y="244" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">2026-12-18</text>
+        <text x="264" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">IssueCommentEvent on huggingface/transformers</text>
+        <text x="812" y="244" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">2026-12-23</text>
       </g>
   
 </svg>
