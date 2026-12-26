@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="215" viewBox="0 0 840 215" role="img" aria-labelledby="stats-card-title stats-card-desc">
   <title id="stats-card-title">GitHub Statistics</title>
-  <desc id="stats-card-desc">GitHub statistics for KrrishKhurana06: 4 stars, 53 commits, 0 pull requests, 4 public repositories.</desc>
+  <desc id="stats-card-desc">GitHub statistics for KrrishKhurana06: 4 stars, 57 commits, 0 pull requests, 4 public repositories.</desc>
   <defs>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6D4AFF" />
@@ -63,7 +63,7 @@
       </g>
       <g class="anim-fade" style="animation-delay: 0.11s">
         <rect x="228" y="76" width="184" height="56" rx="9" fill="#EFF3F8" stroke="#CBD5E1" stroke-width="1" />
-        <text x="242" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#1D6FE8">53</text>
+        <text x="242" y="102" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#1D6FE8">57</text>
         <text x="242" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Total Commits</text>
       </g>
       <g class="anim-fade" style="animation-delay: 0.16s">
